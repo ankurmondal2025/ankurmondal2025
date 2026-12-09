@@ -1,16 +1,21 @@
-## Hi there 👋
+ # 👋 Hi, I'm Ankur Mondal!
 
-<!--
-**ankurmondal2025/ankurmondal2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 B.Tech CSE (Data Science) Student
 
-Here are some ideas to get you started:
+💻 C Programmer | Web Development Learner  
+🤖 Exploring Artificial Intelligence & Data Science  
+🌐 Interested in Full Stack Development  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 My Journey
+- Learning C Programming
+- Exploring HTML, CSS & JavaScript
+- Building beginner-friendly projects
+- Exploring AI, ML & Cloud Computing
+
+### 🛠️ Technologies
+C | HTML | CSS | JavaScript | Python | GitHub
+
+### 🎯 My Goal
+To become a skilled developer and build meaningful technology projects.
+
+**From Beginner to Builder.** 💙
